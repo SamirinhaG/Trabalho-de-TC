@@ -116,10 +116,10 @@ def executar(instrucoes, rotulos, entradas, verbose):
             variaveis[var] = variaveis[var] + 1
             pc = pc + 1
         elif tipo == "dec":
-            if variaveis[var] > 0:  # não existe número negativo
+            if variaveis[var] > 0:  
                 variaveis[var] = variaveis[var] - 1
             pc = pc + 1
-        else:  # IF V != 0 GOTO L
+        else:  
             if variaveis[var] != 0:
                 if destino in rotulos:
                     pc = rotulos[destino]
