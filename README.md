@@ -1,5 +1,5 @@
 Trabalho de Teoria da Computação
-Interpretador da linguagem L feito em Python.
+ - Interpretador da linguagem L feito em Python.
 
 Integrantes do grupo: Samira Gomes Thalisson Gesian Mylena Vieira
 
