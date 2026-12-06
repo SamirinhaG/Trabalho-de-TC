@@ -35,7 +35,7 @@ Comentários: tudo depois de `#` é ignorado.
 python main.py [-v] exemplos/programa.txt X1 X2 X3 ...
 ```
 
-(No Linux funciona `python3 ./main.py ...` ou `python3 main.py ...`.)
+(No Linux funciona `python3 ./main.py ...` ou `python3 main.py ...`)
 
 - `programa.txt` — arquivo com o programa em L
 - `X1 X2 ...` — valores de entrada (números naturais): `10 100 7 8` carrega X1=10, X2=100, X3=7, X4=8
