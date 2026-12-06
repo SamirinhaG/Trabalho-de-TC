@@ -1,7 +1,7 @@
 import re
 import sys
 
-LIMITE_PASSOS = 1000000  
+LIMITE_PASSOS = 50000000  # proteção contra loop infinito
 
 def erro(mensagem):
     print("Erro:", mensagem)
@@ -145,7 +145,7 @@ def main():
         argumentos.remove("-v")
 
     if len(argumentos) < 1:
-        print("Uso: ./main.py [-v] programa.l X1 X2 X3 ...")
+        print("Uso: python main.py [-v] programa.txt X1 X2 X3 ...")
         sys.exit(1)
 
     caminho = argumentos[0]
