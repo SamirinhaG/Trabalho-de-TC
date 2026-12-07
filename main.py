@@ -1,7 +1,7 @@
 import re
 import sys
 
-LIMITE_PASSOS = 50000000  # proteção contra loop infinito
+LIMITE_PASSOS = 50000000  
 
 def erro(mensagem):
     print("Erro:", mensagem)
