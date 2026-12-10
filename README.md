@@ -1,6 +1,6 @@
 # Trabalho de Teoria da Computação — Interpretador da Linguagem L
 
-Implementação da Opção 1: um interpretador da linguagem L, feito em Python (sem bibliotecas externas).
+Implementação da Opção 1: um interpretador da linguagem L, feito em Python.
 
 Integrantes:
 - Samira Gomes
