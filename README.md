@@ -10,7 +10,7 @@ Integrantes:
 ## Como executar
 
 ```
-python main.py [-v] exemplos/programa.txt X1 X2 X3 ...
+python main.py -v exemplos/programa.txt X1 X2 X3 ...
 ```
 
 (No Linux funciona `python3 ./main.py ...` ou `python3 main.py ...`)
