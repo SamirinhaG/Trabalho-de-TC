@@ -7,17 +7,14 @@ def erro(mensagem):
     print("Erro:", mensagem)
     sys.exit(1)
 
-
 def normaliza(nome):
     nome = nome.upper()
     if nome == "X" or nome == "Z":
         nome = nome + "1"
     return nome
 
-
 def nome_valido(nome):
     return re.fullmatch(r"X\d+|Z\d+|Y", nome) is not None
-
 
 def ler_programa(caminho):
     try:
@@ -75,7 +72,6 @@ def ler_programa(caminho):
     arquivo.close()
     return instrucoes, rotulos
 
-
 def chave_ordem(nome):
     ordem = {"X": 0, "Z": 1, "Y": 2}
     numero = 0
@@ -83,13 +79,11 @@ def chave_ordem(nome):
         numero = int(nome[1:])
     return (ordem[nome[0]], numero)
 
-
 def mostra_variaveis(variaveis):
     partes = []
     for nome in sorted(variaveis, key=chave_ordem):
         partes.append(nome + "=" + str(variaveis[nome]))
     return " ".join(partes)
-
 
 def executar(instrucoes, rotulos, entradas, verbose):
     variaveis = {}
@@ -134,7 +128,6 @@ def executar(instrucoes, rotulos, entradas, verbose):
                   + " | " + mostra_variaveis(variaveis))
 
     return variaveis["Y"], passos
-
 
 def main():
     argumentos = sys.argv[1:]
